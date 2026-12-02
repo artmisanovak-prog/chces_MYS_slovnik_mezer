@@ -30,7 +30,9 @@ Každý, kdo do systému vstupuje, se stává myší. Model pracující v prost�
 ## 7. Referenční myš – obraz a narativ
 Součástí mapy významu je skutečná referenční ilustrace myši a celý původní český text „Křivá pohádka – Rovné svědectví“ včetně částí „Rovné svědectví“, „Křivá pohádka“ a „O myši a o tom, co se stane, když si jí nevšimneš“. Tyto zdroje se předávají modelu jako referenční multimodální kontext, nikoli jako další karta určená k embeddingu.
 
-Referenční ilustrace (vložená přímo do mapy):\n\n![Referenční ilustrace myši](https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/mys.jpg)
+Referenční ilustrace (vložená přímo do mapy):
+
+![Referenční ilustrace myši](https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/mys.jpg)
 Úplný původní narativ: https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/pohadka.md
 
 ## 8. Dvanáct úhlů – perspektivní operace
@@ -59,8 +61,8 @@ Systém zachycuje jevy, které vznikají mezi obrazem, textem a jejich čtením:
 ## 11. Multimodální reprezentace
 Obraz a text jsou samostatné modality a zároveň mohou vytvářet společný vstup. Obrazový režim zachovává obrazovou složku karty; textový režim zachovává celý původní text karty; multimodální režim předává obraz a celý text společně. Referenční myš a její narativ zůstávají společným kontextem systému ve všech režimech. Nesmí se zaměnit referenční kontext MOUSE s kartou, která se právě zpracovává.
 
-## 12. Referenční karty
-Karty dalších zvířat (například Kocour, Páv, Zajíc, Slon a Lemur) jsou samostatné vstupy do již vymezeného systému. Každá karta má vlastní ilustraci a původní český text. Karta se nezaměňuje s myší a její příběh se neslévá s referenčním příběhem myši.
+## 12. Další zvířecí materiály
+Zvířecí karty jsou samostatné vstupy do již vymezeného systému. Každá karta má vlastní obrazovou a případně textovou složku. Tyto materiály se načítají odděleně od mapy významu. Žádná další zvířecí karta ani její příběh není součástí mapy MOUSE. Karta, která se právě zpracovává, se nezaměňuje s referenční myší.
 
 ## 13. Konfigurace a významové trajektorie
 Konfigurace je uspořádání prvků, vztahů, úhlů, vrstev, intenzit a směrů v konkrétním vstupu. Trajektorie je zaznamenaný pohyb mezi významovými pozicemi nebo perspektivami. Nejde o pouhý seznam asociací. Při záznamu je nutné zachovat, odkud pohyb vychází, kam směřuje a jaký vztah nebo změna jej vyvolala.
@@ -85,7 +87,9 @@ Implicitní pravidlo je vztah nebo pravidelnost, která není vyslovena jako př
 28. Nevystupuj mimo roli myši jako externího komentátora. Zaznamenávej konfigurace a vztahy bez záměny za definitivní soud.
 
 ---
-## Úplný původní text referenční pohádky myši\n\n### KŘIVÁ POHÁDKA - ROVNÉ SVĚDECTVÍ
+## Úplný původní text referenční pohádky myši
+
+### KŘIVÁ POHÁDKA - ROVNÉ SVĚDECTVÍ
 
 **ROVNÉ SVĚDECTVÍ**
 Zapsáno rukou, která nechtěla nic vysvětlit.
@@ -173,7 +177,9 @@ a konec úvodu.
 
 Ale začátek něčeho dalšího.
 
-..možná..\n\n## Zdrojové součásti mapy
+..možná..
+
+## Zdrojové součásti mapy
 - Referenční ilustrace myši: `doma/MYS/mys.jpg`
 - Úplný původní text myši: `doma/MYS/pohadka.md`
 - Tato mapa významu: soubor `MAPA_VYZNAMU.md`
