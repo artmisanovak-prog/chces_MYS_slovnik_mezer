@@ -30,7 +30,7 @@ Každý, kdo do systému vstupuje, se stává myší. Model pracující v prost�
 ## 7. Referenční myš – obraz a narativ
 Součástí mapy významu je skutečná referenční ilustrace myši a celý původní český text „Křivá pohádka – Rovné svědectví“ včetně částí „Rovné svědectví“, „Křivá pohádka“ a „O myši a o tom, co se stane, když si jí nevšimneš“. Tyto zdroje se předávají modelu jako referenční multimodální kontext, nikoli jako další karta určená k embeddingu.
 
-Referenční ilustrace: https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/mys.jpg
+Referenční ilustrace (vložená přímo do mapy):\n\n![Referenční ilustrace myši](https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/mys.jpg)
 Úplný původní narativ: https://raw.githubusercontent.com/artmisanovak-prog/chces_MYS_slovnik_mezer/main/doma/MYS/pohadka.md
 
 ## 8. Dvanáct úhlů – perspektivní operace
@@ -85,7 +85,95 @@ Implicitní pravidlo je vztah nebo pravidelnost, která není vyslovena jako př
 28. Nevystupuj mimo roli myši jako externího komentátora. Zaznamenávej konfigurace a vztahy bez záměny za definitivní soud.
 
 ---
-## Zdrojové součásti mapy
+## Úplný původní text referenční pohádky myši\n\n### KŘIVÁ POHÁDKA - ROVNÉ SVĚDECTVÍ
+
+**ROVNÉ SVĚDECTVÍ**
+Zapsáno rukou, která nechtěla nic vysvětlit.
+Tyto pohádky nevyprávějí příběhy tak, jak by měly.
+Místo kouzel tu vládne nedorozumění.
+Místo dobra a zla – podivný klid mezi nimi.
+Zvířata tu mluví, ale ne proto, aby nás bavila.
+Říkají to, co lidé nemohou vyslovit.
+Příběhy, co se spíš staly, než vymyslely –
+a možná se pořád dějí. 
+Jen je nelze vidět z běžného úhlu.
+
+**KŘIVÁ POHÁDKA**
+Taková malá, divná, křivá pohádka o myši, 
+co možná ani není pohádka, ale něco,
+co se stalo.
+A v tom světě jsou i jiná zvířata 
+– čáp, páv, kocour, kozel… ale všechno to je 
+napůl sen, napůl vtip, napůl výklad a napůl úplně mimo..
+
+
+# O MYŠI a o tom, co se stane, když si jí NEvšimneš
+
+Kdysi – zároveň ne tak docela dávno.
+A ne úplně blízko, ale zase ani ne nijak moc daleko.
+Žila jedna myš.
+
+Byla malá, tak jak to u myší normálně bývá.
+A měla dvě veliké uši, což také není u myši žádná vzácnost.
+
+Nebyla nijak zvlášť rychlá, ale ani úplně pomalá.
+Nebyla hloupá, ale ani kdovíjak chytrá.
+Na první pohled obyčejná, běžná myš.
+
+Ale ne - normální.
+
+Všímala si věcí, které ostatní přehlíželi.
+
+Například toho, že se ve vzduchu občas zadrhne věta.
+Nebo že páv, když se nikdo nedívá, přepočítává svá oka.
+Nebo že čáp někdy jen tak přistane na komíně a zapomene, koho měl donést.
+
+A tahle myš si začala věci zapisovat.
+Ne na papír. Ale tak nějak. Do ticha.
+Do koutů. Do skulin mezi slovama, kde to obvykle nikdo nečte.
+
+A pak si jednoho dne všimla, že se kolem ní začínají hromadit zvířata.
+
+Ne v řadě. Ne v kruhu. Prostě… tak nějak.
+
+A každé si neslo něco, co nevysvětlovalo.
+
+Zajíc měl popálené uši a voněl po kouři.
+Kocour se dusil smíchem, protože spolkl tečku.
+Slon si v chobotu nesl třešně, co nikdy nedozrají.
+A lemur se nedíval na nic, jen na stranu, kde nic nebylo.
+
+Myš neříkala nic.
+Ale všechno si poznamenala.
+
+A pak se jednoho dne zeptala první větu.
+
+Ne velkou. Ne důležitou.
+Jenom tu jednu:
+
+„Chceš myš?“
+
+A to nebyla otázka, co se ptá na ni samotnou.
+To byla otázka, co se ptá na všechno.
+
+Na smysl. Na jazyk. Na strach.
+Na to, co si z nás kdo udělá.
+
+A taky na to, jestli si tuhle pohádku necháš vyprávět do konce.
+Nebo zapištíš a utečeš.
+Nebo si ji složíš jinak.
+
+Protože od té chvíle už to nebyla jen myš.
+
+Byl to klíč.
+A pádlo.
+A past.
+
+a konec úvodu.
+
+Ale začátek něčeho dalšího.
+
+..možná..\n\n## Zdrojové součásti mapy
 - Referenční ilustrace myši: `doma/MYS/mys.jpg`
 - Úplný původní text myši: `doma/MYS/pohadka.md`
 - Tato mapa významu: soubor `MAPA_VYZNAMU.md`
